@@ -1,6 +1,6 @@
 # Stack Overflow Temporal Network: Centrality and Link Prediction
 
-Coursework for the MSc in *Advanced Informatics and Computing Systems – Software Development and Artificial Intelligence* (track: *Artificial Intelligence and Smart Software Applications*), Department of Informatics, University of Piraeus. Course: **Social Network Analysis**. Team project.
+Coursework for the MSc in *Advanced Informatics and Computing Systems – Software Development and Artificial Intelligence* (track: *Artificial Intelligence and Smart Software Applications*), Department of Informatics, University of Piraeus. Course: **Social Network Analysis**. Team project: the code includes work by other team members. Repository maintained by Christos Orfaneas.
 
 ## Purpose
 Time-aware analysis of the Stack Overflow temporal interaction network: the edge stream is split into
